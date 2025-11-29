@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SS Engineering Services — Where Engineering Meets Reliability</title>
+  <meta name="description" content="SS Engineering Services — Building Strength with Precision. Construction, civil engineering, project management and site services." />
+  <style>
+    /* Simple, modern responsive CSS for a construction company */
+    :root{
+      --accent:#c62828; /* deep red */
+      --muted:#6b7280;
+      --bg:#f7f7f9;
+      --card:#ffffff;
+      --radius:14px;
+      --max:1200px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111}
+    header{background:#fff;padding:18px 24px;box-shadow:0 2px 8px rgba(10,10,10,0.05)}
+    .container{max-width:var(--max);margin:0 auto;padding:0 20px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+	nav{margin-left:auto}
+	nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600} nav{margin-left:auto}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:40px 0}
+    .hero-inner{display:flex;flex-direction:column;gap:18px}
+    h1{font-size:38px;margin:0}
+    p.lead{color:var(--muted);margin:0;font-size:16px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{background:transparent;border:2px solid rgba(0,0,0,0.06)}
+
+    /* hero image */
+    .hero-media{border-radius:16px;overflow:hidden;box-shadow:0 8px 30px rgba(11,11,11,0.12)}
+    .hero-media img{display:block;width:100%;height:100%;object-fit:cover;min-height:320px}
+
+    /* services */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,12,0.06)}
+    .service h3{margin:8px 0 6px}
+    .service p{margin:0;color:var(--muted)}
+
+    /* projects gallery */
+    .projects{margin:40px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .grid img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+
+    /* about + contact */
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact form{display:flex;flex-direction:column;gap:10px}
+    .input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e6ea}
+    .footer{padding:28px 0;color:var(--muted);font-size:14px}
+
+    @media (max-width:900px){
+      .services{grid-template-columns:repeat(2,1fr)}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .split{grid-template-columns:1fr}
+      h1{font-size:28px}
+    }
+    @media (max-width:560px){
+      .services{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">
+		 <img src="images/ssLogo.Png" alt="SS Engineering Services Logo" class="logo" style="object-fit:contain;">
+		</div>
+        <div>
+          <div style="font-weight:800">SS Engineering Services</div>
+          <div style="font-size:12px;color:var(--muted)">Where Engineering Meets Reliability — Building Strength with Precision</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Trusted construction & civil engineering partner for commercial & residential projects</h1>
+        <p class="lead">We deliver end-to-end construction services — structural works, site management, renovation, and project consulting with a focus on safety and durability.</p>
+        <div class="cta">
+          <button class="btn btn-primary">Get a Quote</button>
+          <button class="btn btn-ghost">Our Portfolio</button>
+        </div>
+      </div>
+      <div class="hero-media" style="margin-top:8px">
+        <!-- Replace these images with your own. Unsplash-based construction images used as placeholders -->
+         <img src="images/Project.jpg" alt="construction site with crane">
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 style="margin-top:28px">Our Services</h2>
+      <div class="services">
+        <div class="card service">
+          <h3>Structural Construction</h3>
+          <p>Foundations, frames, concrete works, and structural retrofitting with certified engineers on site.</p>
+        </div>
+        <div class="card service">
+          <h3>Project Management</h3>
+          <p>Planning, scheduling, procurement, and on-site supervision to keep your project on time and budget.</p>
+        </div>
+        <div class="card service">
+          <h3>Renovation & Fit-Out</h3>
+          <p>Interior & exterior renovation, finishes, MEP coordination and turnkey fit-out services.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 style="margin-top:34px">Recent Projects</h2>
+      <p class="lead">A visual selection of our recent sites — click any image to open full size.</p>
+      <div class="grid" style="margin-top:12px">
+	 
+        <img src="images/Project1.jpg" alt="high-rise construction">
+        <img src="images/Project2.jpg" alt="steel beams and construction">
+        <img src="images/Project3.jpg" alt="workers on site">
+        <img src="images/Project4.jpg" alt="crane at sunset">
+		<img src="images/Project5.jpg" alt="concrete pouring">
+		<img src="images/Project6.jpg" alt="site inspection">
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:36px">
+      <div class="split">
+        <div>
+          <h2>About SS Engineering Services</h2>
+          <p class="lead">With decades of combined experience, our team brings engineering excellence, safety-first practices and transparent communication to every project.</p>
+          <ul style="color:var(--muted);">
+            <li>Licensed civil & structural engineers</li>
+            <li>Site supervisors and quality control</li>
+            <li>Committed to sustainability and waste reduction</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Why clients choose us</h3>
+          <p style="color:var(--muted)">We blend local knowledge, reliable timelines and competitive pricing — backed by workmanship warranties and strong safety records.</p>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <div style="padding:8px 10px;border-radius:10px;background:#f3f4f6">Trusted contractors</div>
+            <div style="padding:8px 10px;border-radius:10px;background:#f3f4f6">Safety-first</div>
+            <div style="padding:8px 10px;border-radius:10px;background:#f3f4f6">Transparent pricing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:34px">
+      <h2>Contact Us</h2>
+      <div class="split">
+        <div class="card contact">
+          <form onsubmit="event.preventDefault();alert('Form submitted — integrate with your backend or email service');">
+            <input class="input" placeholder="Full name" required />
+            <input class="input" placeholder="Email" type="email" required />
+            <input class="input" placeholder="Phone" />
+            <textarea class="input" placeholder="Tell us about your project" rows="5"></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Get in touch</h3>
+            <p style="color:var(--muted)">Address: 4 RAJA RAJA CHOLAN STREET MUTHTAMIZH NAGAR THIRUNINRAVUR</p>
+            <p style="color:var(--muted)">Phone: +91 98840 44651</p>
+            <p style="color:var(--muted)">Email: ssengineeringservices2025@gmail.com</p>
+          </div>
+
+          <div style="margin-top:12px" class="card">
+            <h3>Office hours</h3>
+            <p style="color:var(--muted)">Mon — Sat: 9:00 AM — 8:00 PM</p>
+            <p style="color:var(--muted)">Sun: By appointment</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div>© <strong>SS Engineering Services</strong> — All rights reserved.</div>
+      <div style="color:var(--muted)">Designed by SS Engineering Services</div>
+    </div>
+  </footer>
+
+</body>
+</html>
